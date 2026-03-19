@@ -4,7 +4,7 @@
 
 - 📍 Brazil, 26y
 - 🔭 Looking for opportunities...
-- 🧑‍🎓 Computer Science student at the Federal University of Jataí (UFJ)
+- 🧑‍🎓 Artificial Intelligence student at the Federal University of Jataí (UFJ)
 - 🤝 Friendly
 - 💬 Ask me about Java, JavaScript, React, Spring, HTML, CSS, PHP, SQL, C
 
