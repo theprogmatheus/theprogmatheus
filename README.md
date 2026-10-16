@@ -2,7 +2,7 @@
 
 <img src="https://komarev.com/ghpvc/?username=theprogmatheus&color=blue" alt="Profile views">
 
-- 📍 Brazil, 26y
+- 📍 Brazil, 27y
 - 🔭 Looking for opportunities...
 - 🧑‍🎓 Artificial Intelligence student at the Federal University of Jataí (UFJ)
 - 🤝 Friendly
