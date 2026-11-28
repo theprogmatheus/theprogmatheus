@@ -46,3 +46,8 @@ Software developer focused on backend engineering, legacy system modernization, 
   - 🥈 2nd Place — SECOMP & UFJ TechWeek Programming Marathon (2026)
   - 🥈 2nd Place — SECOMP Programming Marathon (2025)
   - 🥉 3rd Place — Abóbora Contest, Rio Verde (2025)
+
+---
+
+> *"Don't think that your choices are immutable; you can always change the course of your life when you think it's necessary.""*  
+> — **Matheus Aguiar**
